@@ -1,0 +1,37 @@
+Retro Sound Player - VECA 사용 조건 (프리웨어)
+
+Copyright (c) Vacuumcar & Muse. All rights reserved.
+
+1. 이 프로그램은 개인·단체 모두 무료로 사용할 수 있습니다.
+2. 재배포는 원본 파일 그대로만 허용합니다. 파일을 수정한
+   버전의 배포, 역공학을 통한 파생 프로그램의 배포,
+   상업적 판매는 금지합니다.
+3. 소스 코드는 공개하지 않습니다.
+4. 이 프로그램은 "있는 그대로" 제공되며, 명시적이든
+   묵시적이든 어떤 보증도 하지 않습니다. 사용으로 생긴
+   손해에 대해 제작자는 책임지지 않습니다.
+5. 사용한 오픈소스 부품의 저작권과 라이선스는 각 제작자
+   에게 있으며, THIRD_PARTY_NOTICES.md와 NOTICE.md에
+   고지되어 있습니다.
+6. 곡 파일은 포함되어 있지 않습니다. 재생하는 곡의
+   저작권은 각 권리자에게 있습니다.
+
+---
+
+Retro Sound Player - VECA Terms of Use (Freeware)
+
+Copyright (c) Vacuumcar & Muse. All rights reserved.
+
+1. This program may be used free of charge by anyone.
+2. Redistribution is permitted only in its original,
+   unmodified form. Distributing modified versions or
+   derivative programs, and commercial sale, are prohibited.
+3. The source code is not published.
+4. This program is provided "as is", without warranty of
+   any kind. The authors are not liable for any damages
+   arising from its use.
+5. Third-party open source components remain under their
+   respective licenses; see THIRD_PARTY_NOTICES.md and
+   NOTICE.md.
+6. No song files are included. Copyright in songs you play
+   belongs to their respective owners.
